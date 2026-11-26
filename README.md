@@ -181,5 +181,5 @@ El desarrollo incluyó análisis de requisitos, diseño de base de datos, diseñ
 
 GitHub de los autores:
 
-- Fátima García Muriana → https://github.com/FatimaGarM
+- Fátima García Muriana → https://github.com/FatimaGarciaMuriana
 - Luis Martín Benítez → https://github.com/luiswave-es
